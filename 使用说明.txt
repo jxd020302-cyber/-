@@ -1,0 +1,6 @@
+﻿慕奈格公司网站  |  第 51 版
+官网 https://architectural-entry-door-collection.jxd020302.chatgpt.site/
+网站源码包含页面源码、配置、服务端代码和构建结果。网页、图片、视频、3D 文件位于 网站源码\dist\client。
+本地预览时在“网站源码”文件夹中打开终端，运行 node preview.mjs ，在浏览器访问 http://127.0.0.1:4179/ 。按 Ctrl+C 结束预览。
+发布备份保存第 51 版发布包。源码提交 a7a4941328ce924e1fd76f36d758b6adc40478e4。
+备份不含云端数据库、存储桶、登录凭据或 Git 历史。修改本地文件不会自动更新线上网站。

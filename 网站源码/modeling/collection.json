@@ -1,0 +1,730 @@
+[
+ {
+  "code": "MMD-01L",
+  "prefix": "MMD",
+  "id": 33,
+  "box": [
+   64,
+   83,
+   177,
+   259
+  ],
+  "hinge": "l",
+  "source": "11.jpg"
+ },
+ {
+  "code": "MMD-02L",
+  "prefix": "MMD",
+  "id": 35,
+  "box": [
+   62,
+   70,
+   178,
+   267
+  ],
+  "hinge": "r",
+  "source": "12.jpg"
+ },
+ {
+  "code": "MMD-03L",
+  "prefix": "MMD",
+  "id": 39,
+  "box": [
+   63,
+   76,
+   178,
+   263
+  ],
+  "hinge": "l",
+  "source": "19.jpg"
+ },
+ {
+  "code": "MMD-04L",
+  "prefix": "MMD",
+  "id": 71,
+  "box": [
+   52,
+   31,
+   191,
+   287
+  ],
+  "hinge": "r",
+  "source": "2-1展厅简约风-封面.jpg"
+ },
+ {
+  "code": "MMD-05L",
+  "prefix": "MMD",
+  "id": 77,
+  "box": [
+   91,
+   82,
+   179,
+   264
+  ],
+  "hinge": "r",
+  "source": "2.jpg"
+ },
+ {
+  "code": "MMD-06L",
+  "prefix": "MMD",
+  "id": 165,
+  "box": [
+   61,
+   44,
+   164,
+   283
+  ],
+  "hinge": "r",
+  "source": "2026-05-05 141734(1).png"
+ },
+ {
+  "code": "MMD-07L",
+  "prefix": "MMD",
+  "id": 508,
+  "box": [
+   85,
+   84,
+   157,
+   218
+  ],
+  "hinge": "l",
+  "source": "2026-09-19 091653.png"
+ },
+ {
+  "code": "MMD-08L",
+  "prefix": "MMD",
+  "id": 511,
+  "box": [
+   68,
+   76,
+   169,
+   243
+  ],
+  "hinge": "l",
+  "source": "2026-09-19 091821.png"
+ },
+ {
+  "code": "MMD-09L",
+  "prefix": "MMD",
+  "id": 514,
+  "box": [
+   65,
+   57,
+   174,
+   278
+  ],
+  "hinge": "l",
+  "source": "2026-09-19 091838.png"
+ },
+ {
+  "code": "MMD-10L",
+  "prefix": "MMD",
+  "id": 520,
+  "box": [
+   71,
+   67,
+   169,
+   252
+  ],
+  "hinge": "r",
+  "source": "2026-09-19 093521.png"
+ },
+ {
+  "code": "MMD-11L",
+  "prefix": "MMD",
+  "id": 523,
+  "box": [
+   75,
+   96,
+   164,
+   246
+  ],
+  "hinge": "l",
+  "source": "2026-09-19 093536.png"
+ },
+ {
+  "code": "MMD-12L",
+  "prefix": "MMD",
+  "id": 533,
+  "box": [
+   85,
+   80,
+   155,
+   233
+  ],
+  "hinge": "l",
+  "source": "2026-09-22 102605.png"
+ },
+ {
+  "code": "MMD-13L",
+  "prefix": "MMD",
+  "id": 569,
+  "box": [
+   67,
+   52,
+   173,
+   275
+  ],
+  "hinge": "r",
+  "source": "2026-09-26 091945.png"
+ },
+ {
+  "code": "MMD-14L",
+  "prefix": "MMD",
+  "id": 606,
+  "box": [
+   43,
+   45,
+   167,
+   284
+  ],
+  "hinge": "r",
+  "source": "2026-09-29 094608.png"
+ },
+ {
+  "code": "MMD-15L",
+  "prefix": "MMD",
+  "id": 704,
+  "box": [
+   76,
+   80,
+   162,
+   253
+  ],
+  "hinge": "l",
+  "source": "2026-10-04 132829.jpg"
+ },
+ {
+  "code": "MMD-16L",
+  "prefix": "MMD",
+  "id": 708,
+  "box": [
+   74,
+   61,
+   149,
+   269
+  ],
+  "hinge": "l",
+  "source": "2026-10-04 132836.jpg"
+ },
+ {
+  "code": "MMD-17L",
+  "prefix": "MMD",
+  "id": 741,
+  "box": [
+   69,
+   60,
+   171,
+   269
+  ],
+  "hinge": "r",
+  "source": "2026-10-06 124322.png"
+ },
+ {
+  "code": "MMD-18L",
+  "prefix": "MMD",
+  "id": 913,
+  "box": [
+   80,
+   22,
+   199,
+   269
+  ],
+  "hinge": "l",
+  "source": "2026-10-17 123947.png"
+ },
+ {
+  "code": "MMD-19L",
+  "prefix": "MMD",
+  "id": 1052,
+  "box": [
+   74,
+   70,
+   163,
+   272
+  ],
+  "hinge": "l",
+  "source": "2026-10-26 125025(1).png"
+ },
+ {
+  "code": "MMD-20L",
+  "prefix": "MMD",
+  "id": 1165,
+  "box": [
+   70,
+   74,
+   170,
+   245
+  ],
+  "hinge": "r",
+  "source": "2026-10-31 153017.png"
+ },
+ {
+  "code": "MMD-21L",
+  "prefix": "MMD",
+  "id": 1248,
+  "box": [
+   71,
+   50,
+   169,
+   279
+  ],
+  "hinge": "l",
+  "source": "2026-11-09 140544.png"
+ },
+ {
+  "code": "MMD-22L",
+  "prefix": "MMD",
+  "id": 1627,
+  "box": [
+   63,
+   42,
+   164,
+   258
+  ],
+  "hinge": "r",
+  "source": "2026-12-15 110653.png"
+ },
+ {
+  "code": "MMD-23L",
+  "prefix": "MMD",
+  "id": 1660,
+  "box": [
+   56,
+   45,
+   181,
+   264
+  ],
+  "hinge": "l",
+  "source": "2简约蓝色-封面.jpg"
+ },
+ {
+  "code": "MMD-24L",
+  "prefix": "MMD",
+  "id": 1679,
+  "box": [
+   71,
+   86,
+   170,
+   258
+  ],
+  "hinge": "l",
+  "source": "30.jpg"
+ },
+ {
+  "code": "MMD-25L",
+  "prefix": "MMD",
+  "id": 1680,
+  "box": [
+   61,
+   77,
+   175,
+   260
+  ],
+  "hinge": "l",
+  "source": "32.jpg"
+ },
+ {
+  "code": "DED-01L",
+  "prefix": "DED",
+  "id": 248,
+  "box": [
+   60,
+   85,
+   173,
+   271
+  ],
+  "hinge": "d",
+  "source": "2026-05-09 153445.jpg"
+ },
+ {
+  "code": "DED-02L",
+  "prefix": "DED",
+  "id": 249,
+  "box": [
+   62,
+   86,
+   174,
+   271
+  ],
+  "hinge": "d",
+  "source": "2026-05-09 153448.jpg"
+ },
+ {
+  "code": "DED-03L",
+  "prefix": "DED",
+  "id": 251,
+  "box": [
+   65,
+   86,
+   174,
+   271
+  ],
+  "hinge": "d",
+  "source": "2026-05-09 153452.jpg"
+ },
+ {
+  "code": "DED-04L",
+  "prefix": "DED",
+  "id": 252,
+  "box": [
+   61,
+   86,
+   174,
+   271
+  ],
+  "hinge": "d",
+  "source": "2026-05-09 153501.jpg"
+ },
+ {
+  "code": "DED-05L",
+  "prefix": "DED",
+  "id": 254,
+  "box": [
+   60,
+   84,
+   174,
+   271
+  ],
+  "hinge": "d",
+  "source": "2026-05-09 153504.jpg"
+ },
+ {
+  "code": "DED-06L",
+  "prefix": "DED",
+  "id": 255,
+  "box": [
+   61,
+   85,
+   174,
+   271
+  ],
+  "hinge": "d",
+  "source": "2026-05-09 153505.jpg"
+ },
+ {
+  "code": "DED-07L",
+  "prefix": "DED",
+  "id": 256,
+  "box": [
+   61,
+   85,
+   174,
+   271
+  ],
+  "hinge": "d",
+  "source": "2026-05-09 153507.jpg"
+ },
+ {
+  "code": "DED-08L",
+  "prefix": "DED",
+  "id": 258,
+  "box": [
+   61,
+   87,
+   174,
+   271
+  ],
+  "hinge": "d",
+  "source": "2026-05-09 153549.png"
+ },
+ {
+  "code": "DED-09L",
+  "prefix": "DED",
+  "id": 504,
+  "box": [
+   73,
+   91,
+   164,
+   235
+  ],
+  "hinge": "d",
+  "source": "2026-09-19 091631.png"
+ },
+ {
+  "code": "DED-10L",
+  "prefix": "DED",
+  "id": 509,
+  "box": [
+   71,
+   80,
+   168,
+   265
+  ],
+  "hinge": "d",
+  "source": "2026-09-19 091758.png"
+ },
+ {
+  "code": "DED-11L",
+  "prefix": "DED",
+  "id": 510,
+  "box": [
+   79,
+   94,
+   157,
+   237
+  ],
+  "hinge": "d",
+  "source": "2026-09-19 091815.png"
+ },
+ {
+  "code": "DED-12L",
+  "prefix": "DED",
+  "id": 513,
+  "box": [
+   68,
+   54,
+   174,
+   254
+  ],
+  "hinge": "d",
+  "source": "2026-09-19 091834.png"
+ },
+ {
+  "code": "DED-13L",
+  "prefix": "DED",
+  "id": 548,
+  "box": [
+   86,
+   85,
+   173,
+   234
+  ],
+  "hinge": "d",
+  "source": "2026-09-26 091900.png"
+ },
+ {
+  "code": "DED-14L",
+  "prefix": "DED",
+  "id": 588,
+  "box": [
+   62,
+   55,
+   172,
+   266
+  ],
+  "hinge": "d",
+  "source": "2026-09-26 095621.png"
+ },
+ {
+  "code": "DED-15L",
+  "prefix": "DED",
+  "id": 626,
+  "box": [
+   68,
+   31,
+   172,
+   250
+  ],
+  "hinge": "d",
+  "source": "2026-09-29 094646.png"
+ },
+ {
+  "code": "DED-16L",
+  "prefix": "DED",
+  "id": 647,
+  "box": [
+   47,
+   25,
+   194,
+   250
+  ],
+  "hinge": "d",
+  "source": "2026-10-02 025957(1).png"
+ },
+ {
+  "code": "DED-17L",
+  "prefix": "DED",
+  "id": 764,
+  "box": [
+   70,
+   51,
+   164,
+   263
+  ],
+  "hinge": "d",
+  "source": "2026-10-07 125958.png"
+ },
+ {
+  "code": "DED-18L",
+  "prefix": "DED",
+  "id": 1113,
+  "box": [
+   65,
+   82,
+   173,
+   250
+  ],
+  "hinge": "d",
+  "source": "2026-10-29 111852.png"
+ },
+ {
+  "code": "WGED-01L",
+  "prefix": "WGED",
+  "id": 60,
+  "box": [
+   92,
+   52,
+   176,
+   271
+  ],
+  "hinge": "r",
+  "source": "2 罗 展厅原木风-封面.jpg"
+ },
+ {
+  "code": "WGED-02L",
+  "prefix": "WGED",
+  "id": 210,
+  "box": [
+   91,
+   93,
+   173,
+   241
+  ],
+  "hinge": "r",
+  "source": "2026-05-08 205149(1).png"
+ },
+ {
+  "code": "WGED-03L",
+  "prefix": "WGED",
+  "id": 212,
+  "box": [
+   73,
+   93,
+   173,
+   241
+  ],
+  "hinge": "r",
+  "source": "2026-05-08 211740(1).png"
+ },
+ {
+  "code": "WGED-04L",
+  "prefix": "WGED",
+  "id": 214,
+  "box": [
+   73,
+   93,
+   173,
+   241
+  ],
+  "hinge": "l",
+  "source": "2026-05-08 211747(1).png"
+ },
+ {
+  "code": "WGED-05L",
+  "prefix": "WGED",
+  "id": 499,
+  "box": [
+   44,
+   20,
+   151,
+   301
+  ],
+  "hinge": "r",
+  "source": "2026-09-16 163707.jpg"
+ },
+ {
+  "code": "WGED-06L",
+  "prefix": "WGED",
+  "id": 558,
+  "box": [
+   66,
+   35,
+   172,
+   298
+  ],
+  "hinge": "r",
+  "source": "2026-09-26 091931.png"
+ },
+ {
+  "code": "WGED-07L",
+  "prefix": "WGED",
+  "id": 564,
+  "box": [
+   97,
+   59,
+   175,
+   245
+  ],
+  "hinge": "l",
+  "source": "2026-09-26 091940.png"
+ },
+ {
+  "code": "WGED-08L",
+  "prefix": "WGED",
+  "id": 705,
+  "box": [
+   91,
+   106,
+   163,
+   279
+  ],
+  "hinge": "r",
+  "source": "2026-10-04 132830.jpg"
+ },
+ {
+  "code": "WGED-09L",
+  "prefix": "WGED",
+  "id": 1017,
+  "box": [
+   72,
+   61,
+   173,
+   244
+  ],
+  "hinge": "r",
+  "source": "2026-10-23 104834.png"
+ },
+ {
+  "code": "GD-01L",
+  "prefix": "GD",
+  "id": 600,
+  "box": [
+   67,
+   61,
+   181,
+   288
+  ],
+  "hinge": "r",
+  "source": "2026-09-28 140046.png"
+ },
+ {
+  "code": "GD-02L",
+  "prefix": "GD",
+  "id": 634,
+  "box": [
+   61,
+   33,
+   187,
+   293
+  ],
+  "hinge": "r",
+  "source": "2026-10-02 025104.png"
+ },
+ {
+  "code": "GD-03L",
+  "prefix": "GD",
+  "id": 745,
+  "box": [
+   81,
+   68,
+   153,
+   247
+  ],
+  "hinge": "l",
+  "source": "2026-10-06 124330.png"
+ },
+ {
+  "code": "GD-04L",
+  "prefix": "GD",
+  "id": 874,
+  "box": [
+   81,
+   72,
+   157,
+   265
+  ],
+  "hinge": "l",
+  "source": "2026-10-12 100225.png"
+ }
+]

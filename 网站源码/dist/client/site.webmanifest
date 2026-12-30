@@ -1,0 +1,25 @@
+{
+  "name": "MUNAIGE Doors",
+  "short_name": "MUNAIGE",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f8f5ee",
+  "theme_color": "#202728",
+  "icons": [
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/door-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/door-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

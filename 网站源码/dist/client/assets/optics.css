@@ -1,0 +1,52 @@
+.model-dialog {
+  width: min(96vw, 68rem);
+}
+.model-stage {
+  height: clamp(16rem, 55vh, 37rem);
+}
+.model-stage[data-view="door"] {
+  /* Seamless studio paper. It lands on the same tone as the unlit floor baked
+     into the models, so there is no horizon line where they meet. */
+  background: radial-gradient(ellipse at 48% 32%, #e8dfcf 0%, #e0d7c6 54%, #ded5c4 100%);
+}
+.model-stage[data-view="door"][data-light="evening"] {
+  /* A product studio does not repaint itself when the light changes; only the
+     capture does. A dark backdrop here tore a visible seam at the floor edge. */
+  background: radial-gradient(ellipse at 48% 32%, #e8dfcf 0%, #e0d7c6 54%, #ded5c4 100%);
+}
+.model-stage[data-view="reference"] {
+  background: #e7e4dc;
+}
+.model-stage[data-view="reference"] .model-poster {
+  margin: 0;
+  padding: .65rem;
+}
+.model-poster img {
+  max-width: 100%;
+  min-height: 0;
+}
+.model-light {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin-inline-start: auto;
+  color: var(--muted);
+  font-size: .875rem;
+}
+.model-light select {
+  min-height: 42px;
+  padding: .45rem .55rem;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: inherit;
+  cursor: pointer;
+}
+@media (max-width: 700px) {
+  .model-light { margin-inline-start: 0; }
+}
+@media (max-width: 590px) {
+  .model-stage { height: clamp(14rem, 46svh, 27rem); }
+  .model-switch button { padding-inline: .65rem; }
+}

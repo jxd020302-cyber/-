@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalog Editor</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #211e19;
+      --quiet: #655d50;
+      --line: #d7cdbd;
+      --paper: #faf7f0;
+      --sand: #eee7d8;
+      font: 1rem/1.55 system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--sand); }
+    main { width: min(100% - 2rem, 52rem); margin: 0 auto; padding: 3rem 0; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.1; }
+    h1 { font-size: clamp(2.6rem, 8vw, 4.5rem); margin: 0; }
+    h2 { font-size: 1.8rem; margin: 0 0 .75rem; }
+    p { margin: .55rem 0; }
+    button, input { font: inherit; }
+    .panel { margin: 1rem 0; padding: clamp(1rem, 4vw, 1.7rem); background: var(--paper); border: 1px solid var(--line); }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }
+    .actions + p { margin-top: .8rem; }
+    button, .file-label { display: inline-flex; justify-content: center; align-items: center; min-height: 2.75rem; padding: .5rem .85rem; color: var(--paper); background: var(--ink); border: 1px solid var(--ink); border-radius: .2rem; cursor: pointer; }
+    button.secondary, .file-label { color: var(--ink); background: transparent; }
+    button:hover, .file-label:hover { filter: brightness(1.25); }
+    button:focus-visible, input:focus-visible, #file-input:focus-visible + .file-label { outline: 2px solid #905111; outline-offset: 3px; }
+    input:not([type="checkbox"]) { width: 100%; color: var(--ink); background: #fffdf8; border: 1px solid #a99d8a; border-radius: .2rem; padding: .5rem .7rem; min-height: 2.75rem; }
+    input[type="checkbox"] { width: 1.05rem; height: 1.05rem; margin: 0 .45rem 0 0; vertical-align: -.12rem; accent-color: var(--ink); }
+    .field { display: grid; gap: .25rem; }
+    .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .product { display: grid; grid-template-columns: 1fr minmax(10rem, 14rem); gap: 1rem; align-items: center; padding: .7rem 0; border-top: 1px solid var(--line); }
+    .product label { font-weight: 600; }
+    .quiet, small { color: var(--quiet); }
+    small { display: block; font-size: .875rem; }
+    .check { display: flex; align-items: baseline; gap: .25rem; padding: .2rem 0; }
+    fieldset { margin: .8rem 0 0; padding: .65rem .8rem; border: 1px solid var(--line); }
+    legend { padding: 0 .25rem; }
+    #status { margin: .8rem 0 0; }
+    #status[data-error] { color: #8a280f; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    [hidden] { display: none !important; }
+    @media (max-width: 34rem) {
+      main { padding-top: 1.5rem; }
+      .fields, .product { grid-template-columns: 1fr; gap: .5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Catalog Editor</h1>
+    <section class="panel" aria-label="Open catalog">
+      <div class="actions">
+        <button id="open-file" type="button">Open site.json</button>
+        <input id="file-input" class="sr-only" type="file" accept=".json,application/json">
+        <label class="file-label" for="file-input">Import a JSON file</label>
+      </div>
+      <p class="quiet">Choose the <code>site.json</code> file in the website project folder to edit its catalog.</p>
+      <p id="status" role="status" aria-live="polite" hidden></p>
+    </section>
+
+    <form id="catalog" hidden>
+      <section class="panel" aria-labelledby="site-heading">
+        <h2 id="site-heading">Website details</h2>
+        <div class="fields">
+          <label class="field" for="site-name">Display name<input id="site-name" required></label>
+          <label class="field" for="site-email">Inquiry email<input id="site-email" type="email"></label>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="prices-heading">
+        <h2 id="prices-heading">Product prices</h2>
+        <p class="quiet" id="price-help">Include the currency in the price, for example USD 1,250. Clear a price to hide it from the catalog.</p>
+        <div id="products"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="payment-heading">
+        <h2 id="payment-heading">Payment methods</h2>
+        <label class="check" for="payment-enabled"><input id="payment-enabled" type="checkbox">Show payment methods in the catalog</label>
+        <p class="quiet">These choices are for display. They include no checkout or payment account details.</p>
+        <fieldset>
+          <legend>Methods</legend>
+          <div id="payment-methods"></div>
+        </fieldset>
+      </section>
+
+      <section class="panel" aria-label="Save catalog">
+        <div class="actions">
+          <button id="save-file" type="submit">Save site.json</button>
+          <button class="secondary" type="submit" value="download">Download site.json</button>
+        </div>
+        <p class="quiet">If you download the file, use it to replace <code>site.json</code> in the project folder. Run <code>node build.mjs</code> in that folder to rebuild the website, then publish the updated build.</p>
+        <p id="save-status" role="status" aria-live="polite" hidden></p>
+      </section>
+    </form>
+  </main>
+  <script>
+    const defaultMethods = ['Bank transfer', 'Credit or debit card', 'PayPal'];
+    const form = document.querySelector('#catalog');
+    const openButton = document.querySelector('#open-file');
+    const importInput = document.querySelector('#file-input');
+    const fileStatus = document.querySelector('#status');
+    const saveStatus = document.querySelector('#save-status');
+    const saveButton = document.querySelector('#save-file');
+    const nameInput = document.querySelector('#site-name');
+    const emailInput = document.querySelector('#site-email');
+    const paymentEnabled = document.querySelector('#payment-enabled');
+    const productList = document.querySelector('#products');
+    const paymentList = document.querySelector('#payment-methods');
+    let config;
+    let fileHandle;
+    let priceInputs = [];
+
+    function setStatus(element, message, isError = false) {
+      element.textContent = message;
+      element.hidden = !message;
+      element.toggleAttribute('data-error', isError);
+    }
+
+    function validateCatalog(data) {
+      const isValidProduct = (product) => product && typeof product.slug === 'string' && product.slug && typeof product.name === 'string' && product.name;
+      if (!data || typeof data.name !== 'string' || !Array.isArray(data.products) || !data.products.length || !data.products.every(isValidProduct)) {
+        throw new Error('Choose a site.json file with a website name and products.');
+      }
+      if (new Set(data.products.map((product) => product.slug)).size !== data.products.length) {
+        throw new Error('The products in this file must have unique identifiers.');
+      }
+      if (data.payment?.methods != null && (!Array.isArray(data.payment.methods) || data.payment.methods.some((method) => typeof method !== 'string'))) {
+        throw new Error('The payment methods in this file must be text entries.');
+      }
+    }
+
+    async function loadCatalog(file, handle) {
+      try {
+        const data = JSON.parse((await file.text()).replace(/^\uFEFF/, ''));
+        validateCatalog(data);
+        config = data;
+        fileHandle = handle;
+        renderCatalog();
+        setStatus(fileStatus, 'Opened ' + file.name + ' with ' + data.products.length + ' products.');
+        setStatus(saveStatus, '');
+      } catch (error) {
+        setStatus(fileStatus, error instanceof SyntaxError ? 'This file contains invalid JSON.' : error.message, true);
+      }
+    }
+
+    function renderCatalog() {
+      nameInput.value = config.name;
+      emailInput.value = config.email || '';
+      paymentEnabled.checked = config.payment?.enabled === true;
+      const chosenMethods = config.payment?.methods || [];
+      paymentList.replaceChildren();
+      for (const method of new Set([...defaultMethods, ...chosenMethods])) {
+        const label = document.createElement('label');
+        const checkbox = document.createElement('input');
+        checkbox.type = 'checkbox';
+        checkbox.value = method;
+        checkbox.checked = chosenMethods.includes(method);
+        label.className = 'check';
+        label.append(checkbox, document.createTextNode(method));
+        paymentList.append(label);
+      }
+
+      productList.replaceChildren();
+      priceInputs = config.products.map((product, index) => {
+        const row = document.createElement('div');
+        const label = document.createElement('label');
+        const category = document.createElement('small');
+        const input = document.createElement('input');
+        row.className = 'product';
+        input.id = 'price-' + index;
+        input.value = product.price ?? '';
+        input.placeholder = 'Price hidden';
+        input.setAttribute('aria-describedby', 'price-help');
+        label.htmlFor = input.id;
+        label.textContent = product.name;
+        category.textContent = product.category || '';
+        if (category.textContent) label.append(category);
+        row.append(label, input);
+        productList.append(row);
+        return input;
+      });
+
+      saveButton.hidden = !fileHandle;
+      form.hidden = false;
+    }
+
+    function downloadCatalog(contents) {
+      const url = URL.createObjectURL(new Blob([contents], { type: 'application/json' }));
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'site.json';
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      setStatus(saveStatus, 'Downloaded site.json. Replace the project file with this copy before rebuilding.');
+    }
+
+    openButton.hidden = typeof window.showOpenFilePicker !== 'function';
+    openButton.addEventListener('click', async () => {
+      try {
+        const [handle] = await window.showOpenFilePicker({
+          types: [{ description: 'Catalog JSON', accept: { 'application/json': ['.json'] } }]
+        });
+        await loadCatalog(await handle.getFile(), handle);
+      } catch (error) {
+        if (error.name !== 'AbortError') {
+          setStatus(fileStatus, 'The browser could not open the file directly. Use Import a JSON file.', true);
+        }
+      }
+    });
+
+    importInput.addEventListener('change', async () => {
+      const [file] = importInput.files;
+      if (file) await loadCatalog(file);
+      importInput.value = '';
+    });
+
+    form.addEventListener('input', () => {
+      nameInput.setCustomValidity('');
+      setStatus(saveStatus, '');
+    });
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const name = nameInput.value.trim();
+      if (!name) {
+        nameInput.setCustomValidity('Enter a website display name.');
+        nameInput.reportValidity();
+        return;
+      }
+      const updated = {
+        ...config,
+        name,
+        email: emailInput.value.trim(),
+        payment: {
+          ...config.payment,
+          enabled: paymentEnabled.checked,
+          methods: Array.from(paymentList.querySelectorAll('input:checked'), (input) => input.value)
+        },
+        products: config.products.map((product, index) => ({ ...product, price: priceInputs[index].value.trim() }))
+      };
+      const contents = JSON.stringify(updated, null, 2) + '\n';
+      if (!fileHandle || event.submitter?.value === 'download') {
+        downloadCatalog(contents);
+        return;
+      }
+      saveButton.disabled = true;
+      try {
+        const writer = await fileHandle.createWritable();
+        await writer.write(contents);
+        await writer.close();
+        config = updated;
+        setStatus(saveStatus, 'Saved ' + fileHandle.name + '. Rebuild and publish to update the website.');
+      } catch {
+        setStatus(saveStatus, 'The browser could not save this file directly. Use Download site.json to keep your changes.', true);
+      } finally {
+        saveButton.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

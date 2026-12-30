@@ -1,0 +1,1036 @@
+{
+  "name": "MUNAIGE Doors",
+  "email": "jxd020302@gmail.com",
+  "baseUrl": "https://architectural-entry-door-collection.jxd020302.chatgpt.site",
+  "googleVerification": "4N6FD4M_WIKBFltQgWUvMLCl1qmns5yPI86rXYzBM-o",
+  "payment": {
+    "enabled": false,
+    "methods": []
+  },
+  "hero": {
+    "product": "copper-swirl-entry-door",
+    "scene": {
+      "src": "/assets/hero/copper-entry-1200.webp",
+      "mobileSrc": "/assets/hero/copper-entry-720.webp",
+      "width": 1200,
+      "height": 2136,
+      "mobileWidth": 720,
+      "alt": "Copper Swirl Entry Door framed by dark stone, a stepped path, and warm evening light"
+    }
+  },
+  "featured": [
+    "copper-swirl-entry-door",
+    "botanical-scrollwork-double-door",
+    "black-arched-light-double-door",
+    "topographic-relief-double-door"
+  ],
+  "products": [
+    {
+      "slug": "copper-swirl-entry-door",
+      "name": "Copper Swirl Entry Door",
+      "category": "Statement",
+      "description": "Sweeping copper-tone ridges meet blue and light-colored accents along one edge. A long dark pull follows the narrow vertical line of the door.",
+      "price": "",
+      "code": "ED-01",
+      "notes": "Main image and close-up are architectural visualizations.",
+      "images": [
+        {
+          "src": "/assets/doors/copper-swirl-entry-door.jpg",
+          "alt": "Copper-tone entrance door with swirling ridges and blue accents at a dark stone entry",
+          "width": 653,
+          "height": 1440,
+          "source": "visualization"
+        },
+        {
+          "src": "/assets/doors/copper-swirl-entry-door-2.jpg",
+          "alt": "Close view of the copper-tone ridges and blue accents on the door",
+          "width": 653,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ]
+    },
+    {
+      "slug": "botanical-scrollwork-double-door",
+      "name": "Botanical Scrollwork Double Door",
+      "category": "Glazed",
+      "description": "Branching scrollwork fills two glazed panels and continues into a decorative arched transom.",
+      "price": "",
+      "code": "ED-02",
+      "notes": "Main image is an architectural visualization. The gallery includes workshop photos.",
+      "images": [
+        {
+          "src": "/assets/doors/botanical-scrollwork-double-door.jpg",
+          "alt": "Bronze-tone glazed double doors with botanical scrollwork and an arched top",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        },
+        {
+          "src": "/assets/doors/botanical-scrollwork-double-door-2.jpg",
+          "alt": "Workshop front view of the two glazed doors under an arched transom",
+          "width": 1079,
+          "height": 1920,
+          "source": "workshop"
+        },
+        {
+          "src": "/assets/doors/botanical-scrollwork-double-door-3.jpg",
+          "alt": "Angled workshop view of the bronze-tone door frames and scrollwork",
+          "width": 809,
+          "height": 1440,
+          "source": "workshop"
+        },
+        {
+          "src": "/assets/doors/botanical-scrollwork-double-door-4.jpg",
+          "alt": "Detail of the branching metalwork beside the dark pull",
+          "width": 809,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ]
+    },
+    {
+      "slug": "black-arched-light-double-door",
+      "name": "Black Arched-Light Double Door",
+      "category": "Glazed",
+      "description": "Two tall textured glass panels form an arch across the black double doors. Split circular pulls sit above the raised lower panels.",
+      "price": "",
+      "code": "ED-03",
+      "notes": "Main image is an architectural visualization. The gallery includes workshop photos.",
+      "images": [
+        {
+          "src": "/assets/doors/black-arched-light-double-door.jpg",
+          "alt": "Black double doors with arched textured glass and a circular center pull",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        },
+        {
+          "src": "/assets/doors/black-arched-light-double-door-2.jpg",
+          "alt": "Workshop front view of the black arched-light double door",
+          "width": 1079,
+          "height": 1920,
+          "source": "workshop"
+        },
+        {
+          "src": "/assets/doors/black-arched-light-double-door-3.jpg",
+          "alt": "Detail of the textured glass and black circular center pull",
+          "width": 809,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ]
+    },
+    {
+      "slug": "topographic-relief-double-door",
+      "name": "Topographic Relief Double Door",
+      "category": "Statement",
+      "description": "Layered light and dark contours sweep across the two leaves and surround the tall central pulls.",
+      "price": "",
+      "code": "ED-04",
+      "notes": "The gallery includes an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/topographic-relief-double-door.jpg",
+          "alt": "Two dark door leaves with layered contour relief and narrow central pulls",
+          "width": 809,
+          "height": 1440,
+          "source": "reference"
+        },
+        {
+          "src": "/assets/doors/topographic-relief-double-door-2.jpg",
+          "alt": "Architectural visualization of the layered contour door in a lit entrance",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ]
+    },
+    {
+      "slug": "classic-brown-raised-panel-door",
+      "name": "Classic Brown Raised-Panel Door",
+      "category": "Classic",
+      "description": "A broad main leaf and narrow side leaf carry raised molding, with an ornamental crest above the main panel.",
+      "price": "",
+      "code": "ED-05",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/classic-brown-raised-panel-door.jpg",
+          "alt": "Brown raised-panel door and narrow side leaf with a decorative crest",
+          "width": 810,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ]
+    },
+    {
+      "slug": "taupe-arched-transom-entry-door",
+      "name": "Taupe Arched-Transom Entry Door",
+      "category": "Classic",
+      "description": "A dark taupe raised-panel composition sits beneath a patterned semicircular glass transom. A narrow matching leaf sits to one side.",
+      "price": "",
+      "code": "ED-06",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/taupe-arched-transom-entry-door.jpg",
+          "alt": "Dark taupe raised-panel door beneath a patterned semicircular transom",
+          "width": 810,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ]
+    },
+    {
+      "slug": "bronze-halo-double-door",
+      "name": "Bronze Halo Double Door",
+      "category": "Statement",
+      "description": "A large circular centerpiece spans the center seam. The surrounding bronze-tone surface has a fine radiating texture divided by dark trim.",
+      "price": "",
+      "code": "ED-07",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/bronze-halo-double-door.jpg",
+          "alt": "Fine bronze-tone textured door panels with a large circular centerpiece",
+          "width": 810,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ]
+    },
+    {
+      "slug": "gold-medallion-double-door",
+      "name": "Gold Medallion Double Door",
+      "category": "Statement",
+      "description": "An engraved gold-tone disk bridges two dark textured leaves. Matching horizontal bands border the top and bottom.",
+      "price": "",
+      "code": "ED-08",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/gold-medallion-double-door.jpg",
+          "alt": "Dark double doors with an engraved gold-tone circle and gold-tone edge bands",
+          "width": 800,
+          "height": 800,
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "slug": "warm-gray-linear-pull-door",
+      "name": "Warm Gray Linear-Pull Door",
+      "category": "Modern",
+      "description": "A narrow, extra-long dark pull runs vertically against wide gray-brown bands and a simple rectangular surround.",
+      "price": "",
+      "code": "ED-09",
+      "notes": "Main image is an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/warm-gray-linear-pull-door.jpg",
+          "alt": "Gray-brown entry door with a long dark vertical pull and a slim glazed sidelight",
+          "width": 1080,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ]
+    },
+    {
+      "slug": "graphite-bar-pull-entry-door",
+      "name": "Graphite Bar-Pull Entry Door",
+      "category": "Modern",
+      "description": "A single gold-tone horizontal pull contrasts with wide graphite panels and a matching dark frame.",
+      "price": "",
+      "code": "ED-10",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/graphite-bar-pull-entry-door.jpg",
+          "alt": "Graphite door with a slim single horizontal gold-tone pull",
+          "width": 775,
+          "height": 1193,
+          "source": "workshop"
+        }
+      ]
+    },
+    {
+      "slug": "black-textured-glass-double-door",
+      "name": "Black Textured-Glass Double Door",
+      "category": "Glazed",
+      "description": "Tall textured glass fills the matching black leaves and is flanked by two narrow glazed sidelights.",
+      "price": "",
+      "code": "ED-11",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/black-textured-glass-double-door.jpg",
+          "alt": "Black double doors with tall textured glass panes and two narrow glazed sidelights",
+          "width": 810,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ]
+    },
+    {
+      "slug": "black-wave-relief-entry-door",
+      "name": "Black Wave Relief Entry Door",
+      "category": "Statement",
+      "description": "Tightly spaced waves curl across the black face. A slender gold-tone pull sits close to one edge.",
+      "price": "",
+      "code": "ED-12",
+      "notes": "The gallery includes an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/black-wave-relief-entry-door.jpg",
+          "alt": "Black entry door with flowing relief lines and a tall gold-tone pull",
+          "width": 810,
+          "height": 1440,
+          "source": "workshop"
+        },
+        {
+          "src": "/assets/doors/black-wave-relief-entry-door-2.jpg",
+          "alt": "Architectural setting for the black wave relief door",
+          "width": 1079,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ]
+    },
+    {
+      "slug": "bronze-fan-pull-double-door",
+      "name": "Bronze Fan-Pull Double Door",
+      "category": "Statement",
+      "description": "Fine lines radiate across the dark bronze-tone finish and meet at a fan-shaped pair of center pulls.",
+      "price": "",
+      "code": "ED-13",
+      "notes": "The gallery includes an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/bronze-fan-pull-double-door.jpg",
+          "alt": "Deep bronze-tone door with radiating lines and two fan-shaped center pulls",
+          "width": 810,
+          "height": 1440,
+          "source": "workshop"
+        },
+        {
+          "src": "/assets/doors/bronze-fan-pull-double-door-2.jpg",
+          "alt": "Architectural setting for the bronze fan-pull door",
+          "width": 960,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ]
+    },
+    {
+      "slug": "two-tone-faceted-entry-door",
+      "name": "Two-Tone Faceted Entry Door",
+      "category": "Modern",
+      "description": "Angular black panels meet a warm wood-look face along an irregular seam, with narrow diagonal accents.",
+      "price": "",
+      "code": "ED-14",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/two-tone-faceted-entry-door.jpg",
+          "alt": "Black and wood-look geometric door face with a sharply angled central seam",
+          "width": 810,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ]
+    },
+    {
+      "slug": "black-radius-double-door",
+      "name": "Black Radius Double Door",
+      "category": "Modern",
+      "description": "Rounded geometric lines step across two black leaves. Paired reflective pulls meet in the center.",
+      "price": "",
+      "code": "ED-15",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/black-radius-double-door.jpg",
+          "alt": "Black geometric double doors with rounded relief lines and paired reflective pulls",
+          "width": 1079,
+          "height": 1920,
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "slug": "dark-bronze-linear-double-door",
+      "name": "Dark Bronze Linear Double Door",
+      "category": "Modern",
+      "description": "Two dark bronze-tone panels sit within a stepped surround, with narrow highlights at the long matching pulls.",
+      "price": "",
+      "code": "ED-16",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/dark-bronze-linear-double-door.jpg",
+          "alt": "Dark bronze-tone double doors with tall slim pulls within a stepped surround",
+          "width": 1079,
+          "height": 1920,
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "slug": "gray-stained-glass-double-door",
+      "name": "Gray Stained-Glass Double Door",
+      "category": "Glazed",
+      "description": "Tall decorative glass panels have small colored accents. A shallow arched transom and matching sidelights frame the double doors.",
+      "price": "",
+      "code": "ED-17",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/gray-stained-glass-double-door.jpg",
+          "alt": "Gray double doors with stained-glass accents and a shallow glazed arch",
+          "width": 1440,
+          "height": 1920,
+          "source": "workshop"
+        }
+      ]
+    },
+    {
+      "slug": "charcoal-flush-entry-door",
+      "name": "Charcoal Flush Entry Door",
+      "category": "Modern",
+      "description": "A smooth charcoal face and narrow dark frame define this entry design. The example shows the door partly open beside a full-height glazed panel.",
+      "price": "",
+      "code": "ED-18",
+      "notes": "Main image is an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/charcoal-flush-entry-door.jpg",
+          "alt": "A flat charcoal door partly open beside a tall glazed side panel",
+          "width": 810,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ]
+    },
+    {
+      "slug": "copper-sunburst-entry-door",
+      "name": "Copper Sunburst Entry Door",
+      "category": "Statement",
+      "description": "A copper-tone sunburst frames the central split pull against a densely rippled dark surface.",
+      "price": "",
+      "code": "ED-19",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/copper-sunburst-entry-door.jpg",
+          "alt": "Dark rippled entry door with a copper-tone sunburst framing the center pull",
+          "width": 1440,
+          "height": 1920,
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "slug": "crescent-inlay-entry-door",
+      "name": "Crescent Inlay Entry Door",
+      "category": "Statement",
+      "description": "A segmented copper-tone crescent curves across the dark face inside a black frame.",
+      "price": "",
+      "code": "ED-20",
+      "notes": "Main image is an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/crescent-inlay-entry-door.jpg",
+          "alt": "Dark framed door with a segmented copper-tone crescent design",
+          "width": 564,
+          "height": 564,
+          "source": "visualization"
+        }
+      ]
+    },
+    {
+      "slug": "charcoal-star-panel-double-door",
+      "name": "Charcoal Star-Panel Double Door",
+      "category": "Classic",
+      "description": "Recessed rectangular borders step inward around a small star-shaped detail where the two charcoal leaves meet.",
+      "price": "",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/charcoal-star-panel-double-door.jpg",
+          "alt": "Charcoal double doors with long recessed borders and a star-shaped detail in the center",
+          "width": 971,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ],
+      "code": "ED-21"
+    },
+    {
+      "slug": "ebony-square-medallion-double-door",
+      "name": "Ebony Square-Medallion Double Door",
+      "category": "Statement",
+      "description": "Dense circular relief lines cross the subtly divided black face. A small gold-tone medallion with rounded corners sits at the center.",
+      "price": "",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/ebony-square-medallion-double-door.jpg",
+          "alt": "Black textured double doors with a rounded square gold-tone medallion",
+          "width": 1073,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ],
+      "code": "ED-22"
+    },
+    {
+      "slug": "curved-inlay-wood-look-entry-door",
+      "name": "Curved Inlay Wood-Look Entry Door",
+      "category": "Statement",
+      "description": "Dark curved bands wrap around the wood-look face. Narrow dark lines continue the arcs across the panel.",
+      "price": "",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/curved-inlay-wood-look-entry-door.jpg",
+          "alt": "Open wood-look door with sweeping black bands and fine intersecting arcs",
+          "width": 974,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ],
+      "code": "ED-23"
+    },
+    {
+      "slug": "carved-wood-look-arched-entry-door",
+      "name": "Carved Wood-Look Arched Entry Door",
+      "category": "Classic",
+      "description": "A rounded timber-look frame outlines a carved upper arch and deep lower panels. A slim black pull sits near the center.",
+      "price": "",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/carved-wood-look-arched-entry-door.jpg",
+          "alt": "Arched wood-look entry door with carved motifs and a narrow black pull",
+          "width": 912,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ],
+      "code": "ED-24"
+    },
+    {
+      "slug": "pewter-swirl-double-door",
+      "name": "Pewter Swirl Double Door",
+      "category": "Statement",
+      "description": "Tightly spaced curves sweep across two pewter-tone leaves. Two rectangular blocks meet across the center seam.",
+      "price": "",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/pewter-swirl-double-door.jpg",
+          "alt": "Pewter-tone double door with sweeping ridges and two rectangular center pulls",
+          "width": 1080,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ],
+      "code": "ED-25"
+    },
+    {
+      "slug": "branch-mullion-glazed-double-door",
+      "name": "Branch-Mullion Glazed Double Door",
+      "category": "Glazed",
+      "description": "Two tall clear panels are divided by angled and curved bars reminiscent of branching stems. Slim dark pulls sit at the center seam.",
+      "price": "",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/branch-mullion-glazed-double-door.jpg",
+          "alt": "Rectangular glazed double doors with bronze-tone branch-shaped bars",
+          "width": 956,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ],
+      "code": "ED-26"
+    },
+    {
+      "slug": "walnut-look-sidelight-entry-door",
+      "name": "Walnut-Look Sidelight Entry Door",
+      "category": "Modern",
+      "description": "Horizontal warm-brown grain runs across a wide door with a slender full-length pull. A narrow clear sidelight borders one side.",
+      "price": "",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/walnut-look-sidelight-entry-door.jpg",
+          "alt": "Warm brown door with a tall slim pull and a narrow clear sidelight",
+          "width": 999,
+          "height": 1440,
+          "source": "workshop"
+        }
+      ],
+      "code": "ED-27"
+    },
+    {
+      "slug": "honey-grain-minimal-double-door",
+      "name": "Honey-Grain Minimal Double Door",
+      "category": "Modern",
+      "description": "Two broad honey-tone leaves share a quiet center seam. Fine vertical lines give the large flat face a light wood grain.",
+      "price": "",
+      "notes": "Main image is an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/honey-grain-minimal-double-door.jpg",
+          "alt": "Honey-colored flat double doors with narrow vertical wood-look grain",
+          "width": 714,
+          "height": 1134,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-28"
+    },
+    {
+      "slug": "charcoal-amber-accent-entry-door",
+      "name": "Charcoal Amber-Accent Entry Door",
+      "category": "Modern",
+      "description": "A dark flush face meets a narrow amber-colored vertical strip and a full-height pane of clear glazing.",
+      "price": "",
+      "notes": "Main image is an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/charcoal-amber-accent-entry-door.jpg",
+          "alt": "Charcoal entry door with a narrow amber accent strip and one glazed sidelight",
+          "width": 701,
+          "height": 998,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-29"
+    },
+    {
+      "slug": "black-geometric-leaded-glass-double-door",
+      "name": "Black Geometric Leaded-Glass Double Door",
+      "category": "Glazed",
+      "description": "Interlocking circular and geometric lines pattern the tall glass panels. Bright gold-tone pulls sit above the raised black panels.",
+      "price": "",
+      "notes": "Main image is an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/black-geometric-leaded-glass-double-door.jpg",
+          "alt": "Black double doors with tall patterned leaded-glass panes and gold-tone pulls",
+          "width": 731,
+          "height": 1080,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-30"
+    },
+    {
+      "slug": "slate-perforated-inset-entry-door",
+      "name": "Slate Perforated-Inset Entry Door",
+      "category": "Modern",
+      "description": "A very narrow rounded inset runs vertically along the gray door face. The perforated dark detail stands apart from the smooth surrounding panel.",
+      "price": "",
+      "notes": "",
+      "images": [
+        {
+          "src": "/assets/doors/slate-perforated-inset-entry-door.jpg",
+          "alt": "Slate-gray entry door with a narrow rounded vertical inset and perforated detailing",
+          "width": 765,
+          "height": 1270,
+          "source": "reference"
+        }
+      ],
+      "code": "ED-31"
+    },
+    {
+      "slug": "gray-gold-trim-double-door",
+      "name": "Gray Gold-Trim Double Door",
+      "category": "Classic",
+      "description": "Fine gold-tone borders frame two gray leaves. Matching long pulls are mounted near the center seam.",
+      "price": "",
+      "notes": "Main image is an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/gray-gold-trim-double-door.jpg",
+          "alt": "Gray double doors outlined with slim gold-tone trim and matching tall pulls",
+          "width": 670,
+          "height": 942,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-32"
+    },
+    {
+      "slug": "dark-stone-look-facet-entry-door",
+      "name": "Dark Stone-Look Facet Entry Door",
+      "category": "Statement",
+      "description": "Broad dark facets overlap across the face with contrasting subtle textures. A straight dark pull aligns with the narrow right-hand section.",
+      "price": "",
+      "notes": "Main image is an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/dark-stone-look-facet-entry-door.jpg",
+          "alt": "Dark entry door with overlapping stone-look facets and a straight dark pull",
+          "width": 536,
+          "height": 801,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-33"
+    },
+    {
+      "slug": "ivory-halo-double-door",
+      "name": "Ivory Halo Double Door",
+      "category": "Statement",
+      "description": "A pale textured face centers on twin curved pulls within a delicate circular motif. Fine lines extend outward across the ivory-toned leaves.",
+      "price": "",
+      "notes": "Main image is an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/ivory-halo-double-door.jpg",
+          "alt": "Ivory-tone double door with a decorative pale ring and two dark curved pulls",
+          "width": 1082,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-34"
+    },
+    {
+      "slug": "silver-fan-line-double-door",
+      "name": "Silver Fan-Line Double Door",
+      "category": "Statement",
+      "description": "Fine parallel arcs curve upward across the two silver-tone leaves. A sculptural split pull follows the pattern at the center seam.",
+      "price": "",
+      "notes": "Main image is an architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/silver-fan-line-double-door.jpg",
+          "alt": "Silver-tone double doors with fine mirrored curves and a fan-like center pull",
+          "width": 1082,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-35"
+    },
+    {
+      "slug": "navy-sculpted-panel-double-door",
+      "name": "Navy Sculpted-Panel Double Door",
+      "category": "Classic",
+      "description": "Curved inset profiles soften the raised panels on the matching navy leaves. Small warm-tone pulls meet at the center.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/navy-sculpted-panel-double-door.jpg",
+          "alt": "Navy double doors with curved raised-panel detailing and small central pulls",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-36"
+    },
+    {
+      "slug": "branch-relief-wood-look-double-door",
+      "name": "Branch-Relief Wood-Look Double Door",
+      "category": "Statement",
+      "description": "Angled channels branch across two dark wood-look leaves. Straight paired pulls contrast with the radiating relief.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/branch-relief-wood-look-double-door.jpg",
+          "alt": "Dark wood-look double doors with branching grooves and straight central pulls",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-37"
+    },
+    {
+      "slug": "black-brass-stud-double-door",
+      "name": "Black and Gold-Tone Stud Double Door",
+      "category": "Statement",
+      "description": "A regular grid of gold-tone studs extends across two black leaves and the matching upper panel. The paired vertical pulls repeat the warm metal tone.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/black-brass-stud-double-door.jpg",
+          "alt": "Black double doors and upper panel with a regular gold-tone stud pattern",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-38"
+    },
+    {
+      "slug": "arched-ornamental-bronze-double-door",
+      "name": "Arched Ornamental Bronze-Tone Double Door",
+      "category": "Classic",
+      "description": "Dense decorative motifs fill two bronze-tone leaves. The rounded upper profile follows a pale stone arch, and one leaf is shown partly open.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/arched-ornamental-bronze-double-door.jpg",
+          "alt": "Ornate bronze-tone double doors beneath a rounded pale stone arch",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-39"
+    },
+    {
+      "slug": "red-brown-block-relief-entry-door",
+      "name": "Red-Brown Block-Relief Entry Door",
+      "category": "Statement",
+      "description": "Red-brown rectangular blocks are arranged at staggered heights and depths across the tall face. A dark border frames the pattern.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/red-brown-block-relief-entry-door.jpg",
+          "alt": "Tall red-brown entrance door with staggered rectangular relief",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-40"
+    },
+    {
+      "slug": "blue-diamond-glazed-double-door",
+      "name": "Blue Diamond-Glazed Double Door",
+      "category": "Glazed",
+      "description": "Two blue-gray leaves frame tall glazed panels with a repeating diamond pattern. A pale classical surround frames the pair.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/blue-diamond-glazed-double-door.jpg",
+          "alt": "Blue-gray double doors with tall diamond-patterned glass panels",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-41"
+    },
+    {
+      "slug": "dark-brown-banded-double-door",
+      "name": "Dark Brown Banded Double Door",
+      "category": "Modern",
+      "description": "Two wood-look leaves angle outward above a stone walkway. Pale horizontal accents break up the deep brown faces.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/dark-brown-banded-double-door.jpg",
+          "alt": "Open dark brown wood-look double doors with pale horizontal accents",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-42"
+    },
+    {
+      "slug": "silver-fan-relief-entry-door",
+      "name": "Silver Fan-Relief Entry Door",
+      "category": "Statement",
+      "description": "Overlapping silver-tone ribs sweep across the tall face in fan shapes. A warm light near the lower convergence emphasizes the fine relief.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/silver-fan-relief-entry-door.jpg",
+          "alt": "Tall silver-tone entrance door with overlapping fan-shaped ribs",
+          "width": 811,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-43"
+    },
+    {
+      "slug": "honey-horizontal-panel-entry-door",
+      "name": "Honey-Tone Horizontal-Panel Entry Door",
+      "category": "Modern",
+      "description": "Broad horizontal bands define the warm wood-look face. The door is shown partly open between tall glazed sidelights, with a long pull along its vertical edge.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/honey-horizontal-panel-entry-door.jpg",
+          "alt": "Honey-tone wood-look door with horizontal panels and tall glazed sidelights",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-44"
+    },
+    {
+      "slug": "black-stepped-square-entry-door",
+      "name": "Black Stepped-Square Entry Door",
+      "category": "Modern",
+      "description": "Three contrasting stepped square motifs run down the center of the black face. The surrounding dark frame keeps the focus on the geometric inset.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/black-stepped-square-entry-door.jpg",
+          "alt": "Black entrance door with three stacked stepped-square motifs",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-45"
+    },
+    {
+      "slug": "sage-arched-raised-panel-double-door",
+      "name": "Sage Arched Raised-Panel Double Door",
+      "category": "Classic",
+      "description": "Muted sage leaves follow a rounded arch. Lower raised panels and warm-tone ornamental details give the pair a traditional profile.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/sage-arched-raised-panel-double-door.jpg",
+          "alt": "Muted sage arched double doors with raised panels and warm-tone ornaments",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-46"
+    },
+    {
+      "slug": "jade-contour-ring-pull-entry-door",
+      "name": "Jade Contour Ring-Pull Entry Door",
+      "category": "Statement",
+      "description": "Tight, irregular contours run across the dark jade-tone face. A small warm-tone ring pull stands out against the relief.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/jade-contour-ring-pull-entry-door.jpg",
+          "alt": "Dark jade-tone entrance door with fine flowing contours and a ring pull",
+          "width": 809,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-47"
+    },
+    {
+      "slug": "black-veined-sidelight-entry-door",
+      "name": "Black Veined Sidelight Entry Door",
+      "category": "Glazed",
+      "description": "A black leaf with pale veining is shown partly open between full-height glazed panels. The tall rectangular opening emphasizes the vertical layout.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/black-veined-sidelight-entry-door.jpg",
+          "alt": "Partly open black veined door set between tall glazed side panels",
+          "width": 720,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-48"
+    },
+    {
+      "slug": "terracotta-square-lattice-door",
+      "name": "Terracotta-Tone Square-Lattice Entry Door",
+      "category": "Statement",
+      "description": "A grid of small square openings gives the red-brown leaf a patterned face. The door is shown open against a textured masonry surround.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/terracotta-square-lattice-door.jpg",
+          "alt": "Open terracotta-tone door with a square lattice pattern and textured masonry surround",
+          "width": 810,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-49"
+    },
+    {
+      "slug": "light-wood-look-flat-panel-double-door",
+      "name": "Light Wood-Look Flat-Panel Double Door",
+      "category": "Modern",
+      "description": "Two light wood-look leaves meet at a narrow dark seam. The centered, warm-tone pulls contrast with the quiet flat panels.",
+      "price": "",
+      "notes": "Architectural visualization.",
+      "images": [
+        {
+          "src": "/assets/doors/light-wood-look-flat-panel-double-door.jpg",
+          "alt": "Light wood-look flat-panel double doors with centered warm-tone pull hardware",
+          "width": 810,
+          "height": 1440,
+          "source": "visualization"
+        }
+      ],
+      "code": "ED-50"
+    }
+  ],
+  "whatsapp": {
+    "number": "8618958468805",
+    "display": "+86 18958468805",
+    "qr": "/assets/contact/whatsapp-anna.png"
+  },
+  "workshopClips": [
+    {
+      "src": "/assets/workshop/workshop-floor.mp4",
+      "poster": {
+        "src": "/assets/workshop/workshop-floor.jpg",
+        "width": 540,
+        "height": 960,
+        "alt": "Metal frames and workstations on the door workshop floor"
+      },
+      "title": "Frames and equipment",
+      "description": "A look around the workshop, with metal frames, workstations, and racks of profiles.",
+      "duration": 9
+    },
+    {
+      "src": "/assets/workshop/panel-workbench.mp4",
+      "poster": {
+        "src": "/assets/workshop/panel-workbench.jpg",
+        "width": 540,
+        "height": 960,
+        "alt": "Gold-toned textured door panel on a workshop bench"
+      },
+      "title": "Door panels on the bench",
+      "description": "A close view of a textured panel and tools on a workshop bench.",
+      "duration": 10
+    },
+    {
+      "src": "/assets/workshop/packing-crates.mp4",
+      "poster": {
+        "src": "/assets/workshop/packing-crates.jpg",
+        "width": 540,
+        "height": 960,
+        "alt": "Wooden crates being prepared on the factory floor"
+      },
+      "title": "Packing at the factory",
+      "description": "Workshop staff prepare wooden crates on the factory floor.",
+      "duration": 5.25
+    }
+  ],
+  "modelCatalog": true
+}

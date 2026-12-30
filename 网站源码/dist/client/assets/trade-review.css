@@ -1,0 +1,56 @@
+.company-menu{position:relative}.company-menu summary{cursor:pointer;font-weight:600;font-size:.9rem;padding:.8rem .15rem}
+.company-menu[open]>div{position:absolute;inset:100% auto auto -.8rem;z-index:15;min-width:13rem;padding:.4rem .8rem;background:var(--paper);border:1px solid var(--line);box-shadow:0 .4rem 1rem #0002}
+.company-menu[open]>div>a{display:flex;align-items:center;min-height:44px;color:var(--ink)}
+.company-page{padding-block:2rem 4rem}.company-page>header{padding:clamp(2rem,6vw,5rem) 0;border-bottom:1px solid var(--line)}
+.company-page>header h1{font:400 clamp(2.65rem,6vw,5.4rem)/1.05 var(--serif);margin:.65rem 0}
+.company-page>header p:last-child{max-width:51rem;font-size:1.15rem}
+.company-body>section:not(.workshop-section),.trade-faq{max-width:52rem;margin:2.25rem 0}
+.company-body h2{font-family:var(--serif);font-weight:400;font-size:1.9rem;margin-bottom:.5rem}
+.company-body>section p,.trade-faq p{line-height:1.7}.company-body>.workshop-section .container{width:100%}
+.trade-faq details{border-bottom:1px solid var(--line)}.trade-faq summary{cursor:pointer;padding:1rem .15rem;font-weight:600}.trade-faq p{padding:0 .15rem 1rem}
+.model-stage[data-view="door"]{background:radial-gradient(ellipse at 48% 32%,#e8dfcf 0%,#e0d7c6 54%,#ded5c4 100%)}
+.model-stage[data-view="door"] [data-model-host],.model-stage[data-view="door"] model-viewer{background:transparent}
+.model-dimension{display:block;text-align:center;padding:.4rem;color:var(--ink);background:var(--paper-deep);font:600 .9rem/1.4 system-ui}
+.model-dimension[hidden]{display:none}
+.detail-image .reference-frame>img,.studio-panel .reference-frame>img{object-fit:contain}
+.model-stage model-viewer{--progress-bar-height:0px}
+.model-dimension-rule{display:inline-block;width:26px;height:6px;border:1px solid currentColor;border-top:0;margin-right:6px}
+.model-meta [data-model-spec]{font-weight:700}
+@media(max-width:800px){
+ .main-nav .company-menu{display:none}.menu-toggle[aria-expanded=true]~.main-nav .company-menu{display:block;order:5;width:100%;border-top:1px solid var(--line)}
+ .company-menu[open]>div{position:static;box-shadow:none;border:0;padding:.15rem 1rem}
+ html.js-menu .menu-toggle[aria-expanded=true]~.main-nav .company-menu[open] a{color:var(--ink)}
+ .footer-links a,.breadcrumbs a,.salon-caption a,.detail-copy>a,.brief-list a,.model-meta a,.gallery-thumb,.section-heading>a,.salon-switch label,.company-menu summary,.brand,.brief-form a,.model-switch button,.config-grid input,.config-grid select,.model-controls select{min-height:44px;display:inline-flex;align-items:center}
+ .footer-links{flex-wrap:wrap;gap:.1rem 1rem}.model-stage{min-height:13rem}.company-menu summary{display:list-item}
+}
+
+.model-progress{position:absolute;z-index:3;bottom:0;left:0;width:100%;height:5px;border:0;accent-color:#74613d}
+.model-progress[hidden]{display:none}
+@media(max-width:800px){
+ .model-dialog{padding-top:0;scroll-padding-top:6rem}
+ .model-dialog-head{position:sticky;top:0;z-index:6;background:var(--paper);padding:.6rem 0;border-bottom:1px solid var(--line);align-items:center}
+ .model-dialog-head h2{font-size:1.2rem}
+ .model-dialog .button,.model-dialog .model-controls .button,.model-config a,.model-light select,.model-meta a{min-height:44px}
+ .config-grid label:has(input[name="pull"]){grid-column:1/-1}
+ .model-config form>.button,.model-config form>a{display:flex;align-items:center;justify-content:center;width:100%}
+ .model-config a{display:inline-flex;align-items:center}
+ .model-dialog input,.model-dialog select,.catalog-search input,.brief-form input,.brief-form select,.brief-form textarea,.brief-item input{font-size:1rem}
+ .catalog.section{padding-top:1rem}
+ .catalog .catalog-heading{margin-bottom:.85rem;grid-template-columns:minmax(0,1fr) 28%}
+ .catalog-intro{padding:1rem}
+ .catalog .catalog-intro h1{font-size:clamp(1.9rem,7.5vw,2.6rem);margin:.15rem 0}
+ .catalog .catalog-intro p:not(.eyebrow){font-size:.95rem;line-height:1.4;margin-top:.55rem}
+ .catalog-study{min-height:0}
+ .catalog-study>span{position:absolute;bottom:0;padding:.5rem;font:600 .86rem/1.3 var(--sans);background:#141f17c9}
+ .catalog-study>span small{display:none}
+ .catalog .catalog-settings{gap:.3rem;margin-bottom:.7rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .catalog .catalog-settings a{justify-content:center;padding:.2rem;font-size:.88rem;text-align:center}
+ .catalog .catalog-tools{padding-block:.55rem;gap:.5rem}
+ .catalog .result-count{padding:.55rem 0}
+}
+@media print{.company-menu,.procurement-link{display:none}}
+
+@media(max-width:800px){
+ .salon-contact .salon-phone,.product-grid .model-card-link,.filter,.catalog input[type="search"]{min-height:44px}
+ .product-grid .model-card-link,.salon-contact .salon-phone{display:inline-flex;align-items:center}
+}

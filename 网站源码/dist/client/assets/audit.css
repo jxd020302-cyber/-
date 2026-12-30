@@ -1,0 +1,37 @@
+.product-specs {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(1.5rem,5vw,5rem);border-top:1px solid var(--line);padding-block:3rem}
+.product-specs h2 {font:400 clamp(2.2rem,4vw,4rem)/1 var(--serif);margin:.45rem 0 1.3rem}
+.product-specs p+p,.product-specs button {margin-top:1rem}
+.product-specs .details-list{margin:0;align-self:start}
+.product-specs .details-list>div{grid-template-columns:minmax(7rem,.9fr) 1.2fr}
+.detail-image .reference-frame{margin:auto;width:min(100%,560px,calc(72svh * var(--ref-ratio)));aspect-ratio:var(--ref-ratio);background:transparent}
+.detail-image .reference-frame::before{display:none}
+.detail-image .reference-frame>img,.studio-panel .reference-frame>img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.gallery-thumbs{justify-content:center}.gallery-thumb,.studio-panel .gallery-thumb{width:3.2rem;height:3.2rem}
+.image-note{text-align:center}.product-detail{grid-template-columns:minmax(0,.85fr) minmax(0,1fr)}
+.workshop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.workshop-card{display:block}.workshop-card img{width:100%;height:auto;max-height: min(53svh,560px);aspect-ratio:4/5;object-fit:cover}
+.workshop-card>div{position:static;padding:1.25rem 1rem;background:var(--paper);color:var(--ink)}
+.workshop-card>div p,.workshop-card>div span{color:var(--muted)}
+.formal-inquiry{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+.formal-inquiry input{min-width:0;max-width:100%}
+body:has(dialog[open]){overflow:hidden}.model-dialog{max-height:92dvh;overflow:auto;overscroll-behavior:contain}
+.model-stage{height:clamp(11rem,43dvh,32rem)}
+.model-config{margin:.75rem 0;border-block:1px solid var(--line);padding-block:.55rem}
+.model-config summary{cursor:pointer;min-height:44px;padding:.55rem 0;font-weight:600}
+.config-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.6rem;padding:.75rem 0}
+.config-grid label{display:grid;gap:.15rem;font-size:.88rem}.config-grid :is(select,input){height:44px;width:100%;min-width:0}
+@media(max-width:800px){.product-specs,.product-detail{grid-template-columns:minmax(0,1fr)}.workshop-grid{grid-template-columns:minmax(0,1fr)}.workshop-card img{height:min(49svh,26rem);max-height:60svh}
+html.js-menu .site-header>.container{position:relative;padding-block:.35rem;display:flex;align-items:center;flex-wrap:nowrap;gap:.48rem}
+html.js-menu .site-header .brand{margin-right:auto;min-width:0} .brand-name{line-height:1.1}
+html.js-menu .menu-toggle{display:inline-grid;place-items:center;background:transparent;color:inherit;border:1px solid var(--line);font-size:1.2rem;min-width:44px;min-height:44px;order:3}
+html.js-menu .main-nav{display:contents}
+html.js-menu .main-nav a:not(.nav-whatsapp){display:none}
+html.js-menu .site-header .main-nav .nav-whatsapp{display:inline-flex;align-items:center;min-height:44px;font-size:.8rem;white-space:nowrap}
+html.js-menu .site-header:has(.menu-toggle[aria-expanded=true])>.container{flex-wrap:wrap}
+html.js-menu .menu-toggle[aria-expanded=true]~.main-nav a:not(.nav-whatsapp):not(.nav-qr){display:flex;align-items:center;order:5;width:100%;min-height:44px;border-top:1px solid var(--line)}
+.main-nav a,.salon-switch label,.brief-list button,.studio-options button,.model-controls button,.salon-motion-control,.salon-caption .exhibit-model,.model-switch button{min-height:44px}
+}
+@media print{.site-header,.site-footer,.related,.hero-actions,.product-identity a,.breadcrumbs,.gallery-thumbs,.image-inspect,button,dialog,.detail-copy{display:none!important}.product-detail,.product-specs{display:block}.product-detail .reference-frame{width:110px;max-height:170px}.product-specs{padding:1rem 0}.product-specs dl>div{break-inside:avoid}.product-specs h2,.product-identity h1{font-size:22pt}}
+
+@media(min-width:801px){.menu-toggle{display:none!important}}
+@media(max-width:800px){.workshop-card img{height:clamp(8rem,19svh,11rem)}.workshop-card>div{padding:.65rem .75rem}.workshop-grid{gap:.75rem}.workshop-videos video{height:clamp(10rem,27svh,15rem)}}

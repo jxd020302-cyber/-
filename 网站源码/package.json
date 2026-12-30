@@ -1,0 +1,8 @@
+{
+  "name": "architectural-entry-doors",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

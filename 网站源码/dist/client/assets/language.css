@@ -1,0 +1,33 @@
+html .site-header .locale-open:not([hidden]){display:inline-flex;align-items:center;justify-content:center;gap:6px;order:2;flex:none;padding:0 10px;min-height:44px;background:transparent;color:inherit;border:1px solid #b79b7280;font:600 14px/1.4 Arial,sans-serif;cursor:pointer}
+html .locale-open:hover{background:#bd995533!important}
+#choose-language{margin:auto;width:min(90vw,380px);padding:26px;border:none;background:#faf8f2;color:#192c27;box-shadow:0 25px 85px #0005}
+#choose-language::backdrop{background:#07151399;backdrop-filter:blur(5px)}
+#choose-language header,#choose-language button{display:flex;align-items:center;justify-content:space-between}
+#choose-language header{margin-bottom:20px}
+#choose-language small{color:#806335;letter-spacing:.22em;font-size:11px}
+#choose-language h2{font:normal 26px/1.5 Georgia,serif;margin:5px 0;letter-spacing:normal}
+#choose-language button{background:none;border:1px solid #c9c4b8;min-width:44px;height:44px;justify-content:center;color:inherit;font-size:26px;cursor:pointer}
+#choose-language [data-language]{width:100%;justify-content:space-between;padding:0 18px;margin:10px 0;height:56px;font-size:18px}
+#choose-language button:hover{background:#ede8dc}
+#choose-language [aria-pressed=true]{background:#162f2b;color:white}
+#choose-language [aria-pressed=true]:after{content:'✓';color:#efce90}
+#choose-language button:focus-visible,.locale-open:focus-visible{outline:3px solid #c09751;outline-offset:2px}
+html[dir=rtl] body{font-family:Tahoma,Arial,sans-serif}
+html[dir=rtl] body *,html[lang=zh-Hans] body *{letter-spacing:normal!important}
+html[dir=rtl] :is(h1,h2,h3,h4,.eyebrow,.button,.main-nav a),html[lang=zh-Hans] :is(h1,h2,h3){line-height:1.35!important}
+html[dir=rtl] :is(.entry-salon,.salon-exhibit,.guide-deck,.splide__track,.splide__list,model-viewer,.op-slider,input[type=range],.motion-study svg,input[type=email],input[type=tel],[data-brief-output],[href^='tel:'],.footer-whatsapp,#lookup-code,#quick-code,[data-brief-code] small,.brand){direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] :is(.salon-intro,.salon-caption,.guide-deck .splide__slide div){direction:rtl}
+.product-specs [hidden]{display:none!important}
+.product-specs summary{cursor:pointer;text-decoration:underline;padding-block:12px}
+@media(max-width:1100px){
+html[dir=rtl] .site-header .brand{margin-right:0!important;margin-inline-end:auto!important}
+html .site-header .locale-open:not([hidden]){order:1;padding:0 7px}
+}
+@media(max-width:540px){
+html.js-menu .site-header .nav-whatsapp{justify-content:center!important;font-size:0!important;gap:0!important;padding:0!important;min-width:44px!important;width:44px!important}
+html .site-header>.container{gap:6px!important}
+}
+html[dir=rtl] #home-title em{font-style:normal}
+html[dir=rtl] #home-title span{font-size:.86em}
+html[dir=rtl] .nav-whatsapp svg{margin:0!important}
+@media(max-width:540px){html .site-header .nav-whatsapp svg{margin:0!important}}

@@ -1,0 +1,73 @@
+.product-card{position:relative}
+.product-card .pick-door{position:absolute;right:.55rem;top:.55rem;z-index:1;display:flex;align-items:center;justify-content:center;min-height:44px;background:#fffdf6f5;border:1px solid #dad4c7;padding:0 .75rem;box-shadow:0 2px 9px #140f0815;font:600 .9rem var(--sans);color:#24261f;cursor:pointer}
+.pick-door[aria-pressed=true],.product-card .pick-door:hover{background:#244835;color:#fff;border-color:#244835}
+.selection-tools,.selection-tools label,.selection-bar,.design-review :is(header,footer),.quick-model>div{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.selection-tools .result-count{font-size:.88rem}
+.selection-tools label{min-height:44px;font-size:.91rem;cursor:pointer}
+.selection-tools input{width:18px;height:18px;accent-color:#244835;margin:0}
+.selection-bar{position:sticky;top:0;background:#1c251e;color:#fff;z-index:4;padding:.5rem .9rem;margin-bottom:.8rem}
+.selection-bar button,.selection-bar a,.design-review footer a,.quick-model button,.design-review header button{display:inline-flex;align-items:center;justify-content:center;font:600 .93rem var(--sans);border:none;cursor:pointer;min-height:44px;color:#241f16;background:#ecd3a9;text-decoration:none;padding:0 1rem}
+.selection-bar button{color:white;background:transparent;padding:0}
+.selection-bar button:hover,.selection-bar a:hover,.design-review footer a:hover{text-decoration:underline}
+body:has(.design-review[open]){overflow:hidden}
+.design-review{width:min(94vw,50rem);max-width:94vw;max-height:92svh;padding:0;border:none;margin:auto;background:#f9f7f1;color:#24241e;overflow:auto;overscroll-behavior:contain}
+.design-review::backdrop{background:#0c110ed4}
+.design-review :is(header,footer){background:#1c251e;color:#fffaf1;padding:.75rem 1.35rem;position:sticky;z-index:2}
+.design-review header{top:0}
+.design-review footer{bottom:0}
+.design-review header button{background:transparent;color:inherit;font-size:1.8rem;width:44px}
+.design-review h2{font:400 clamp(1.45rem,4vw,2.2rem)/1 var(--serif);color:inherit}
+.design-review footer p{max-width:38ch;font-size:.91rem;line-height:1.4}
+.design-review .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;padding:1.25rem}
+.design-review .one{grid-template-columns:minmax(0,1fr);max-width:30rem;margin:auto}
+.pair select{width:100%;border:1px solid #bcb6a8;border-radius:0;padding:0 .7rem;background:#fffefb;color:#21271b;min-height:44px;font:600 1rem var(--sans)}
+.pair img{width:100%;height:clamp(135px,33svh,345px);object-fit:contain;background:#e8e4db;margin-top:.6rem}
+.pair small{display:block;margin:.4rem 0;color:#665c4c;line-height:1.3;font-size:.8rem}
+.pair a{display:block;text-decoration:none;min-height:44px;color:#234937;font:400 1.55rem/1.06 var(--serif)}
+.pair a:last-child{font:600 1rem var(--sans);padding-top:.75rem}
+.pair dt{font-size:.85rem;font-weight:600;padding-top:.55rem;margin-top:.6rem;border-top:1px solid #d8d0bf;color:#726043}
+.pair dd{margin:.1rem 0 0;line-height:1.45}
+.quick-model{margin:1rem 0;padding:1rem;background:#eeebe1}
+.quick-model label{display:block;font-size:.94rem;font-weight:600;margin-bottom:.45rem}
+.quick-model input{min-height:44px;background:white;padding:0 .65rem;min-width:0;width:100%;font:inherit;border:1px solid #bcb8ab}
+.quick-model button{background:#244835;color:white;white-space:nowrap}
+.quick-model p:not(:empty){margin-top:.5rem;font-size:.9rem}
+@media(max-width:650px){
+  .selection-tools label,.selection-tools .result-count{font-size:.8rem}
+  .selection-tools label{gap:.3rem}
+  .selection-bar{padding:.3rem .45rem}
+  .selection-bar button,.selection-bar a{font-size:.83rem;padding:0 .32rem}
+  .product-card .pick-door{padding:0 .45rem;font-size:.82rem;right:.25rem;top:.25rem;min-height:38px}
+  .design-review :is(header,footer){padding:.4rem .8rem}
+  .design-review footer{display:block}
+  .design-review footer p{font-size:.8rem;max-width:100%;margin-bottom:.4rem}
+  .design-review footer a{width:100%}
+  .design-review .pair{gap:.7rem;padding:.7rem}
+  .pair a{font-size:1.25rem;min-height:3.4em}
+  .pair small{min-height:2.6em}
+  .pair a:last-child{font-size:.9rem}
+  .pair dd{font-size:.94rem}
+  .quick-model{padding:.65rem}
+  .quick-model button{padding:0 .6rem}
+}
+@media(max-width:370px){.selection-tools{flex-wrap:wrap;gap:0}.selection-tools label,.selection-tools .result-count{font-size:.77rem}.selection-bar button,.selection-bar a{font-size:.76rem}}
+@media print{.pick-door,.quick-model,.selection-bar,.selection-tools label{display:none!important}}
+.video-lookup{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:clamp(1.6rem,4vw,3.6rem);border-bottom:1px solid #d8cebd}
+.video-lookup h2{font:400 clamp(2rem,3.4vw,3.4rem)/1.08 var(--serif);letter-spacing:-.03em;margin-top:.4rem}
+.video-lookup form{width:min(43%,32rem)}
+.video-lookup label{display:block;font-size:.95rem;margin-bottom:.45rem}
+.video-lookup form div{display:flex}
+.video-lookup input{flex:1;min-width:0;border:1px solid #aea899;background:#fffefb;border-radius:0;padding:.8rem;font:400 1rem var(--sans)}
+.video-lookup button{background:#224435;color:#fff;border:0;font:600 .95rem var(--sans);padding:.75rem 1.15rem;cursor:pointer}
+.video-lookup button:hover,.quick-model button:hover{background:#102e20}
+@media(max-width:800px){.video-lookup{display:block}.video-lookup form{width:100%;margin-top:1rem}}
+.product-card .card-meta{position:static}
+.catalog .product-card,.product-grid .product-card{position:relative}
+.product-grid .product-card .pick-door{position:static;display:flex;min-height:44px;box-shadow:none;width:100%;margin:.3rem 0 0;background:transparent;border-color:#c4bcae}
+.product-grid .product-card .pick-door[aria-pressed=true]{background:#234734;color:#fff;border-color:#234734}
+.product-grid .product-card .pick-door:hover{background:#e8dec9;color:#1b211b}
+.product-grid .product-card .card-meta{display:flex;flex-direction:column;align-items:stretch;flex:1}
+.product-grid .product-card{display:flex;flex-direction:column}
+.product-grid .product-card .model-card-link{margin-top:auto;align-self:flex-start}
+.design-review .pair a:hover{text-decoration:underline}
+@media(max-height:500px){.design-review footer{position:static}}

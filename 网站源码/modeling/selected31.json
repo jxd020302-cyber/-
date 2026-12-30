@@ -1,0 +1,160 @@
+[
+ {
+  "prefix": "MMD",
+  "source": "1简约木纹转印-封面.jpg",
+  "code": "MMD-26L",
+  "box": [
+   59,
+   70,
+   178,
+   269
+  ],
+  "hinge": "l"
+ },
+ {
+  "prefix": "MMD",
+  "source": "2-1 简约木纹-封面.jpg",
+  "code": "MMD-27L",
+  "box": [
+   45,
+   34,
+   192,
+   292
+  ],
+  "hinge": "l"
+ },
+ {
+  "prefix": "MMD",
+  "source": "2-1轻奢黑木纹子母门-封面.jpg",
+  "code": "MMD-28L",
+  "box": [
+   61,
+   39,
+   180,
+   297
+  ],
+  "hinge": "l"
+ },
+ {
+  "prefix": "GD",
+  "source": "1-1法式玻璃门-封面.jpg",
+  "code": "GD-05L",
+  "box": [
+   63,
+   68,
+   185,
+   297
+  ],
+  "hinge": "l",
+  "split": 0.31
+ },
+ {
+  "prefix": "GD",
+  "source": "9.黑色法式玻璃子母封面.png",
+  "code": "GD-06L",
+  "box": [
+   100,
+   102,
+   164,
+   288
+  ],
+  "hinge": "r"
+ },
+ {
+  "prefix": "GD",
+  "source": "法式玻璃对开封面.png",
+  "code": "GD-07L",
+  "box": [
+   79,
+   105,
+   161,
+   238
+  ],
+  "hinge": "d"
+ },
+ {
+  "prefix": "GD",
+  "source": "玻璃双开门-封面.jpg",
+  "code": "GD-08L",
+  "box": [
+   41,
+   50,
+   206,
+   296
+  ],
+  "hinge": "d"
+ },
+ {
+  "prefix": "WGED",
+  "source": "1-1玻璃木纹双开门-封面(1).jpg",
+  "code": "WGED-10L",
+  "box": [
+   55,
+   26,
+   144,
+   302
+  ],
+  "hinge": "l"
+ },
+ {
+  "prefix": "WGED",
+  "source": "2-0原木门原文件-封面.jpg",
+  "code": "WGED-11L",
+  "box": [
+   62,
+   66,
+   179,
+   290
+  ],
+  "hinge": "r"
+ },
+ {
+  "prefix": "WGED",
+  "source": "3-1邹玻璃木纹子母门去滤镜版-封面.jpg",
+  "code": "WGED-12L",
+  "box": [
+   100,
+   44,
+   192,
+   289
+  ],
+  "hinge": "r"
+ },
+ {
+  "prefix": "WGED",
+  "source": "6 誉 原木一门一景-封面.jpg",
+  "code": "WGED-13L",
+  "box": [
+   44,
+   29,
+   194,
+   288
+  ],
+  "hinge": "r",
+  "split": 0.25
+ },
+ {
+  "prefix": "WGED",
+  "source": "慕奈格水印原木风-封面.jpg",
+  "code": "WGED-14L",
+  "box": [
+   64,
+   35,
+   183,
+   300
+  ],
+  "hinge": "r"
+ },
+ {
+  "prefix": "WGED",
+  "source": "木纹玻璃子母-小封面.png",
+  "code": "WGED-15L",
+  "box": [
+   88,
+   105,
+   139,
+   256
+  ],
+  "hinge": "l"
+ }
+]

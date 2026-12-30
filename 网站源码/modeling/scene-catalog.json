@@ -1,0 +1,206 @@
+{
+  "ED-01": {
+    "id": "villa",
+    "name": "American contemporary stone villa"
+  },
+  "ED-02": {
+    "id": "manor",
+    "name": "European classical manor"
+  },
+  "ED-03": {
+    "id": "arrival",
+    "name": "Residential arrival"
+  },
+  "ED-04": {
+    "id": "saudi",
+    "name": "Saudi contemporary palace"
+  },
+  "ED-05": {
+    "id": "manor",
+    "name": "European classical manor"
+  },
+  "ED-06": {
+    "id": "american",
+    "name": "American modern home"
+  },
+  "ED-07": {
+    "id": "california",
+    "name": "California hillside residence"
+  },
+  "ED-08": {
+    "id": "dubai",
+    "name": "Dubai luxury villa"
+  },
+  "ED-09": {
+    "id": "arrival",
+    "name": "Residential arrival"
+  },
+  "ED-10": {
+    "id": "foyer",
+    "name": "Marble entrance foyer",
+    "interior": true
+  },
+  "ED-11": {
+    "id": "hotel",
+    "name": "Private hotel entrance"
+  },
+  "ED-12": {
+    "id": "night",
+    "name": "Luxury villa at night"
+  },
+  "ED-13": {
+    "id": "foyer",
+    "name": "Marble entrance foyer",
+    "interior": true
+  },
+  "ED-14": {
+    "id": "concrete",
+    "name": "Minimalist concrete residence"
+  },
+  "ED-15": {
+    "id": "night",
+    "name": "Luxury villa at night"
+  },
+  "ED-16": {
+    "id": "foyer",
+    "name": "Marble entrance foyer",
+    "interior": true
+  },
+  "ED-17": {
+    "id": "hotel",
+    "name": "Private hotel entrance"
+  },
+  "ED-18": {
+    "id": "arrival",
+    "name": "Residential arrival"
+  },
+  "ED-19": {
+    "id": "saudi",
+    "name": "Saudi contemporary palace"
+  },
+  "ED-20": {
+    "id": "courtyard",
+    "name": "Private garden courtyard"
+  },
+  "ED-21": {
+    "id": "handover",
+    "name": "Newly finished villa"
+  },
+  "ED-22": {
+    "id": "saudi",
+    "name": "Saudi contemporary palace"
+  },
+  "ED-23": {
+    "id": "wabi",
+    "name": "Japanese wabi-sabi villa"
+  },
+  "ED-24": {
+    "id": "manor",
+    "name": "European classical manor"
+  },
+  "ED-25": {
+    "id": "showroom",
+    "name": "International door showroom"
+  },
+  "ED-26": {
+    "id": "courtyard",
+    "name": "Private garden courtyard"
+  },
+  "ED-27": {
+    "id": "california",
+    "name": "California hillside residence"
+  },
+  "ED-28": {
+    "id": "california",
+    "name": "California hillside residence"
+  },
+  "ED-29": {
+    "id": "concrete",
+    "name": "Minimalist concrete residence"
+  },
+  "ED-30": {
+    "id": "arrival",
+    "name": "Residential arrival"
+  },
+  "ED-31": {
+    "id": "concrete",
+    "name": "Minimalist concrete residence"
+  },
+  "ED-32": {
+    "id": "hotel",
+    "name": "Private hotel entrance"
+  },
+  "ED-33": {
+    "id": "night",
+    "name": "Luxury villa at night"
+  },
+  "ED-34": {
+    "id": "dubai",
+    "name": "Dubai luxury villa"
+  },
+  "ED-35": {
+    "id": "showroom",
+    "name": "International door showroom"
+  },
+  "ED-36": {
+    "id": "handover",
+    "name": "Newly finished villa"
+  },
+  "ED-37": {
+    "id": "wabi",
+    "name": "Japanese wabi-sabi villa"
+  },
+  "ED-38": {
+    "id": "dubai",
+    "name": "Dubai luxury villa"
+  },
+  "ED-39": {
+    "id": "manor",
+    "name": "European classical manor"
+  },
+  "ED-40": {
+    "id": "handover",
+    "name": "Newly finished villa"
+  },
+  "ED-41": {
+    "id": "hotel",
+    "name": "Private hotel entrance"
+  },
+  "ED-42": {
+    "id": "night",
+    "name": "Luxury villa at night"
+  },
+  "ED-43": {
+    "id": "showroom",
+    "name": "International door showroom"
+  },
+  "ED-44": {
+    "id": "handover",
+    "name": "Newly finished villa"
+  },
+  "ED-45": {
+    "id": "american",
+    "name": "American modern home"
+  },
+  "ED-46": {
+    "id": "manor",
+    "name": "European classical manor"
+  },
+  "ED-47": {
+    "id": "wabi",
+    "name": "Japanese wabi-sabi villa"
+  },
+  "ED-48": {
+    "id": "hotel",
+    "name": "Private hotel entrance"
+  },
+  "ED-49": {
+    "id": "arrival",
+    "name": "Residential arrival"
+  },
+  "ED-50": {
+    "id": "foyer",
+    "name": "Marble entrance foyer",
+    "interior": true
+  }
+}

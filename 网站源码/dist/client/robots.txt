@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://architectural-entry-door-collection.jxd020302.chatgpt.site/sitemap.xml
